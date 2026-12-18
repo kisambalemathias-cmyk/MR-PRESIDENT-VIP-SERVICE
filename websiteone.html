@@ -1,0 +1,628 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MR PRESIDENT V.I.P SERVICE</title>
+
+<style>
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: white;
+    color: #154b9f;
+}
+
+/* TOP LANGUAGE BAR */
+
+.top-header {
+    background: #154b9f;
+    height: 110px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 5px 30px;
+}
+
+.language button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+    display: block;
+}
+
+/* MAIN COMPANY HEADER */
+
+.company-header {
+    display: grid;
+    grid-template-columns: 17% 66% 17%;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    min-height: 215px;
+}
+
+.company-header img {
+    width: 100%;
+    max-width: 200px;
+    height: 195px;
+    object-fit: contain;
+    border: 2px solid #154b9f;
+    border-radius: 6px;
+}
+
+.company-center {
+    text-align: center;
+}
+
+.country {
+    font-size: clamp(18px, 3vw, 37px);
+    margin-bottom: 35px;
+}
+
+.company-name {
+    font-size: clamp(24px, 4.7vw, 58px);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.slogan {
+    color: #ff7b0b;
+    font-family: Arial, sans-serif;
+    font-size: clamp(20px, 4vw, 48px);
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #154b9f;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 10px;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: clamp(16px, 2.5vw, 32px);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff851b;
+}
+
+/* MAIN CONTENT */
+
+.main-container {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    gap: 20px;
+    padding: 35px 25px 20px;
+}
+
+/* CEO PROFILE */
+
+.profile {
+    background: #f3f3f3;
+    border-radius: 25px;
+    padding: 12px;
+    text-align: center;
+}
+
+.profile img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border: 10px solid #154b9f;
+    border-radius: 35px;
+}
+
+.profile h2 {
+    font-size: clamp(20px, 2.5vw, 30px);
+    margin-top: 15px;
+    line-height: 1.4;
+}
+
+.profile h3 {
+    color: #ff7b0b;
+    font-size: clamp(20px, 2.5vw, 30px);
+    margin-top: 8px;
+}
+
+/* ORGANIZATION */
+
+.organization {
+    text-align: center;
+}
+
+.organization img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.organization h2 {
+    background: #dedede;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: normal;
+    font-size: 35px;
+    padding: 25px 10px;
+    margin: 12px 5px 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #154b9f;
+    color: white;
+    padding: 15px 25px 8px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 30% 33% 37%;
+    gap: 10px;
+}
+
+.footer-section h2 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+.footer-section h3 {
+    font-size: 18px;
+}
+
+.footer-section p {
+    font-size: 20px;
+    line-height: 1.35;
+}
+
+.footer-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: orange;
+}
+
+.footer-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    float: left;
+    margin-right: 15px;
+}
+
+.copyright {
+    border-top: 2px solid white;
+    text-align: center;
+    margin-top: 8px;
+    padding-top: 8px;
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .top-header {
+        height: 65px;
+        padding: 5px 15px;
+    }
+
+    .language button {
+        font-size: 19px;
+    }
+
+    .company-header {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .company-center {
+        grid-column: 1 / 3;
+        grid-row: 1;
+    }
+
+    .company-header img {
+        height: 100px;
+        max-width: 130px;
+        width: 100%;
+    }
+
+    .company-header img:first-child {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .company-header img:last-child {
+        grid-column: 2;
+        grid-row: 2;
+        justify-self: end;
+    }
+
+    .country {
+        font-size: 19px;
+        margin-bottom: 15px;
+    }
+
+    .company-name {
+        font-size: clamp(18px, 4vw, 30px);
+        white-space: normal;
+    }
+
+    .slogan {
+        font-size: 21px;
+    }
+
+    nav {
+        gap: 12px;
+        padding: 12px 5px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    .main-container {
+        grid-template-columns: 1fr;
+        padding: 20px 12px;
+    }
+
+    .profile {
+        max-width: 450px;
+        margin: auto;
+    }
+
+    .profile img {
+        height: 350px;
+    }
+
+    .organization img {
+        height: 280px;
+    }
+
+    .organization h3 {
+        font-size: 18px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-section h2 {
+        font-size: 28px;
+    }
+
+    .footer-section p {
+        font-size: 17px;
+        overflow-wrap: anywhere;
+    }
+
+    .copyright {
+        font-size: 15px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- LANGUAGE BAR -->
+
+<header class="top-header">
+
+    <div class="language">
+
+        <button onclick="changeLanguage('sw')">
+            Kiswahili
+        </button>
+
+        <button onclick="changeLanguage('en')">
+            English
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- COMPANY HEADER WITH TWO LOGOS -->
+
+<section class="company-header">
+
+    <!-- TANZANIA COAT OF ARMS -->
+
+    <img src="images.JPEG"
+         alt="Tanzania Coat of Arms">
+
+    <!-- COMPANY INFORMATION -->
+
+    <div class="company-center">
+
+        <p class="country" id="country">
+            THE UNITED REPUBLIC OF TANZANIA
+        </p>
+
+        <h2 class="company-name">
+           <MARQUEE> MR PRESIDENT V.I.P SERVICE</MARQUEE>
+        </h2>
+
+        <p class="slogan">
+            Create Memory & Not History.
+        </p>
+
+    </div>
+
+    <!-- COMPANY LOGO -->
+
+    <img src="logo1.png"
+         alt="MR PRESIDENT V.I.P SERVICE Logo">
+
+</section>
+
+
+<!-- NAVIGATION BAR -->
+
+<nav>
+
+    <a href="#home" data-en="Home" data-sw="Nyumbani">
+        Home
+    </a>
+
+    <a href="#about" data-en="About" data-sw="Kuhusu">
+        About
+    </a>
+
+    <a href="#stationery" data-en="Stationery" data-sw="Stationery">
+        Stationery
+    </a>
+
+    <a href="#graphics" data-en="Graphics" data-sw="Michoro">
+        Graphics
+    </a>
+
+    <a href="#microfinance" data-en="Microfinance" data-sw="Mikopo">
+        Microfinance
+    </a>
+
+    <a href="#education" data-en="Education" data-sw="Elimu">
+        Education
+    </a>
+
+    <a href="#public" data-en="Public" data-sw="Umma">
+        Public
+    </a>
+
+</nav>
+
+
+<!-- MAIN CONTENT -->
+
+<main class="main-container" id="home">
+
+
+    <!-- CEO PROFILE -->
+
+    <section class="profile" id="about">
+
+        <img src="IMG_20260705_123933.jpg"
+             alt="Chief Executive Officer">
+
+        <h2>
+            Hon. Kisambale Malosha Mathias
+        </h2>
+
+        <h3 id="position">
+            Chief Executive Officer.
+        </h3>
+
+    </section>
+
+
+    <!-- ORGANIZATION IMAGE -->
+
+    <section class="organization">
+
+        <img src="IMG-20260729-WA0014.jpg"
+             alt="Mwenge Catholic University">
+
+        <h2>
+            Mwenge Catholic University
+        </h2>
+
+    </section>
+
+
+</main>
+
+
+<!-- WEBSITE FOOTER -->
+
+<footer>
+
+    <div class="footer-container">
+
+
+        <!-- COMPANY DESCRIPTION -->
+
+        <section class="footer-section">
+
+            <img src="logo1.png"
+                 class="footer-logo"
+                 alt="Company Logo">
+
+            <h3>
+                Official Website of
+                <br>
+                Mr President V.I.P Service
+            </h3>
+
+            <p style="font-size:12px; margin-top:10px;">
+
+                Represents a formal digital platform
+                providing direct information, service
+                and interaction between Mr President
+                V.I.P Service and public.
+
+            </p>
+
+        </section>
+
+
+        <!-- LOCATION -->
+
+        <section class="footer-section">
+
+            <h2 id="location-title">
+                Location
+            </h2>
+
+            <p>
+                Longuo Primary Mwecau
+                <br>
+                P.O.box 1226
+                <br>
+                Moshi
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <section class="footer-section">
+
+            <h2 id="contacts-title">
+                Contacts
+            </h2>
+
+            <p>
+                Phone/WhatsApp:
+
+                <a href="https://wa.me/255757589121">
+                    +255 757 589 121
+                </a>
+            </p>
+
+            <p>
+                Email:
+
+                <a href="mailto:kisambalemathias@gmail.com">
+                    kisambalemathias@gmail.com
+                </a>
+            </p>
+
+        </section>
+
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+
+    <div class="copyright">
+
+        <p>
+            &copy 2026 Mr President V.I.P Service.
+            All rights reserved.
+        </p>
+
+        <p>
+            Designed, Developed and Maintained by
+            Mr President IT Unity
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function changeLanguage(language) {
+
+    // Change navigation links
+
+    const links = document.querySelectorAll("nav a");
+
+    links.forEach(link => {
+
+        link.textContent = link.dataset[language];
+
+    });
+
+
+    // Change English to Kiswahili
+
+    if (language === "sw") {
+
+        document.getElementById("country").textContent =
+            "JAMHURI YA MUUNGANO WA TANZANIA";
+
+        document.getElementById("position").textContent =
+            "Mkurugenzi Mkuu.";
+
+        document.getElementById("location-title").textContent =
+            "Mahali";
+
+        document.getElementById("contacts-title").textContent =
+            "Mawasiliano";
+
+    }
+
+    // Change Kiswahili to English
+
+    else {
+
+        document.getElementById("country").textContent =
+            "THE UNITED REPUBLIC OF TANZANIA";
+
+        document.getElementById("position").textContent =
+            "Chief Executive Officer.";
+
+        document.getElementById("location-title").textContent =
+            "Location";
+
+        document.getElementById("contacts-title").textContent =
+            "Contacts";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
+
